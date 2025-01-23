@@ -5,9 +5,9 @@ Welcome to the official website repository for **StikNES**! This repository host
 ## Explore the Wiki
 
 - [Features](./features)
-- [License](./license.md)
-- [Adding Skins](./adding-skins.md)
-- [Contributing](./contributing.md)
-- [Contact](./contact.md)
+- [License](./license)
+- [Adding Skins](./adding-skins)
+- [Contributing](./contributing)
+- [Contact](./contact)
 
 Thank you for supporting **StikNES**!
