@@ -4,10 +4,10 @@ Welcome to the official website repository for **StikNES**! This repository host
 
 ## Explore the Wiki
 
-- [Features](./features)
-- [License](./license)
 - [Adding Skins](./adding-skins)
 - [Contributing](./contributing)
 - [Contact](./contact)
+- [Features](./features)
+- [License](./license)
 
 Thank you for supporting **StikNES**!
